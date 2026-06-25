@@ -1,0 +1,21 @@
+# Anime Lineart Pipeline — Python deps (Python 3.11)
+#
+# PyTorch must be installed with the CUDA build first (CUDA 12.4 / Ampere e.g. RTX 3070 Ti):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Then:  pip install -r requirements.txt
+#
+# External tools required on PATH (not pip): ffmpeg, ffprobe, git.
+
+numpy
+opencv-python
+scikit-image
+pillow
+controlnet_aux==0.0.10
+huggingface_hub
+safetensors
+einops
+timm
+imageio
+imageio-ffmpeg
+gdown            # for downloading Anime2Sketch weights from Google Drive (optional)
+tqdm
